@@ -24,3 +24,5 @@ class MyClass
       return view('my-path-to-resources', array('pesopay' => $pesopay));
    }
 }
+
+***
