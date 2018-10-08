@@ -46,7 +46,7 @@ class MyClass
 <?php echo $pesopay->formClose(); ?>
 ```
 
-## DataFeed request handling
+### Retrieving the requests using the DataFeed class
 This will automatically sanitize the requests that you are trying to retrieve.
 ```php
 <?php
