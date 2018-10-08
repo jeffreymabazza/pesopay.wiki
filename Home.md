@@ -5,7 +5,7 @@ Welcome to the PesoPay wiki!
 - PSR-4
 - Secure hash secret
 
-## Example
+## Example rendering the form in your page
 ```php
 <?php
 use JeffMabazza\PesoPay\PesoPay;
@@ -45,3 +45,27 @@ class MyClass
 // Close the form.
 <?php echo $pesopay->formClose(); ?>
 ```
+
+## DataFeed request handling
+This will automatically sanitize the requests that you are trying to retrieve.
+```php
+<?php
+use JeffMabazza\PesoPay\DataFeed;
+
+class MyClass
+{
+   public function handleDataFeed()
+   {
+      $datafeed = new DataFeed();
+      // To add security, you may choose the request method
+      $datafeed = new DataFeed('POST');
+      // Or
+      $dataFeed->setMethod('POST');
+
+      // Retrieve the request. You may specify a default value on the second parameter.
+      // This will return the transactionId or null if not present.
+      $transactionId = $dataFeed->get('transactionId');
+      // This will return the amount or 0 if not present.
+      $amount = $dataFeed->get('amount', 0);
+   }
+}
