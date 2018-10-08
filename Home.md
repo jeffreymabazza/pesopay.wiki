@@ -2,8 +2,8 @@ Welcome to the PesoPay wiki!
 
 ## Requirements
 - PHP >= 5.6
-- PesoPay merchant id
 - PSR-4
+- PesoPay merchant id
 - Secure hash secret
 
 ## Example rendering the form in your page
