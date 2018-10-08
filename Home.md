@@ -33,7 +33,7 @@ class MyClass
 
 // Open the form.
 <?php
-   $form_attributes = array('name' => 'my-form-name', 'id' => 'my-form-id')
+   $form_attributes = array('name' => 'my-form-name', 'id' => 'my-form-id');
    echo $pesopay->formOpen($form_attributes);
 ?>
 
