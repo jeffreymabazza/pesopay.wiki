@@ -30,20 +30,18 @@ class MyClass
 <html>
 ...
 
-// Render your form opening
-// You can customize the attributes of the form
+// Open the form.
 <?php
    $form_attributes = array('name' => 'my-form-name', 'id' => 'my-form-id')
-   echo $pp->formOpen($form_attributes);
+   echo $pesopay->formOpen($form_attributes);
 ?>
 
-// Render your form button
-// You can also customize the value and attributes of the button
+// Optional.
 <?php
    $form_attributes = array('value' => 'Button Value', 'class' => 'my-btn-class');
-   echo $pp->formButton($button_attributes);
+   echo $pesopay->formButton($button_attributes);
 ?>
 
-// Close your form
-<?php echo $pp->formClose(); ?>
+// Close the form.
+<?php echo $pesopay->formClose(); ?>
 ```
