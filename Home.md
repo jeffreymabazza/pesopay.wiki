@@ -25,4 +25,28 @@ class MyClass
    }
 }
 ```
-Test
+
+```php
+<html>
+...
+
+// Render your form opening
+// You can customize the attributes of the form
+<?php
+   echo $pp->formOpen(array(
+      'name'  => 'my_form_name',
+      'id'    => 'my-form-id',
+      'class' => 'my-form-class',
+      'style' => 'color: #fff;',
+   ));
+?>
+
+// Render your form button
+// You can also customize the value and attributes of the button
+<?php
+   echo $pp->formButton(array(
+      'value' => 'My Custom Button Value',
+      'class' => 'my-button-class'
+   ));
+?>
+```
