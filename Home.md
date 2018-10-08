@@ -21,11 +21,11 @@ class MyClass
       $pesopay->setFormParameter('merchantId', '123456');
       $pesopay->setFormParameter('amount', '100.00');
       
-      return view('my-path-to-resources', array('pesopay' => $pesopay));
+      return view('path/sample-page.php', array('pesopay' => $pesopay));
    }
 }
 ```
-
+### sample-page.php
 ```php
 <html>
 ...
@@ -49,4 +49,7 @@ class MyClass
       'class' => 'my-button-class'
    ));
 ?>
+
+// Close your form
+<?php echo $pp->formClose(); ?>
 ```
