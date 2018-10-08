@@ -64,7 +64,6 @@ class MyClass
 
       // Retrieve the request. You may specify the
       // default value on the second parameter.
-
       // This will return the transactionId or null if not present.
       $transactionId = $dataFeed->get('transactionId');
       // This will return the amount or 0 if not present.
