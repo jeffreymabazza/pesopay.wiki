@@ -6,6 +6,7 @@ Welcome to the PesoPay wiki!
 - Secure hash secret
 
 ## Example
+```php
 <?php
 use JeffMabazza\PesoPay\PesoPay;
 
