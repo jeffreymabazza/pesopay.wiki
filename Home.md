@@ -33,21 +33,15 @@ class MyClass
 // Render your form opening
 // You can customize the attributes of the form
 <?php
-   echo $pp->formOpen(array(
-      'name'  => 'my_form_name',
-      'id'    => 'my-form-id',
-      'class' => 'my-form-class',
-      'style' => 'color: #fff;',
-   ));
+   $form_attributes = array('name' => 'my-form-name', 'id' => 'my-form-id')
+   echo $pp->formOpen($form_attributes);
 ?>
 
 // Render your form button
 // You can also customize the value and attributes of the button
 <?php
-   echo $pp->formButton(array(
-      'value' => 'My Custom Button Value',
-      'class' => 'my-button-class'
-   ));
+   $form_attributes = array('value' => 'Button Value', 'class' => 'my-btn-class');
+   echo $pp->formButton($button_attributes);
 ?>
 
 // Close your form
