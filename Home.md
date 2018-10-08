@@ -38,7 +38,7 @@ class MyClass
 
 // Optional.
 <?php
-   $form_attributes = array('value' => 'Button Value', 'class' => 'my-btn-class');
+   $button_attributes = array('value' => 'Button Value', 'class' => 'my-btn-class');
    echo $pesopay->formButton($button_attributes);
 ?>
 
