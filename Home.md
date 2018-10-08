@@ -6,7 +6,7 @@ Welcome to the PesoPay wiki!
 - Secure hash secret
 
 ## Example
-`php`
+
 <?php
 use JeffMabazza\PesoPay\PesoPay;
 
@@ -24,4 +24,4 @@ class MyClass
       return view('my-path-to-resources', array('pesopay' => $pesopay));
    }
 }
-`php`
+```php
